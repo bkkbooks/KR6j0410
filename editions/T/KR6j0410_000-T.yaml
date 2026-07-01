@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0410/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說文殊師利法寶藏陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1185A.xml
+    old_id: T20n1185A
+hash: sha256:ba796debd6a147521e3831b68f54a0d589b4620598c44099c40fee649af59817

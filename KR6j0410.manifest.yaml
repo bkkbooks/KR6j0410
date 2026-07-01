@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6j0410/v1
+canonical_location: https://kanripo.org/bkk/KR6j0410/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說文殊師利法寶藏陀羅尼經
+  identifiers:
+    alt_id:
+    - T20n1185A
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1185A.xml
+    old_id: T20n1185A
+  edition:
+    short: bkk
+editions:
+- short: 房山-CB
+  label: 房山-CB
+  source_xml_id: wit1
+- short: 磧乙-CB
+  label: 磧乙-CB
+  source_xml_id: wit2
+- short: 北藏-CB
+  label: 北藏-CB
+  source_xml_id: wit3
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0410_000.yaml, hash: 'sha256:ba796debd6a147521e3831b68f54a0d589b4620598c44099c40fee649af59817'}
+  - {seq: 1, filename: KR6j0410_001.yaml, hash: 'sha256:a0c82779e7eed2ae42e99eb72c43a83022501d7129c9a7df0cff8f0df9c32998'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0410_001.markers.yaml, hash: 'sha256:3388ad086c7c9a828d87febc4f834d3aa44a18bbe65d1978bdfb58fd9ee76f1e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0410_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8492
+  label: 佛說文殊師利法寶藏陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:0500732b407f1c8e27fcab2fb529904a2706a43ae9e83d95922e917a50210e62
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
