@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0410_000.yaml, hash: 'sha256:ba796debd6a147521e3831b68f54a0d589b4620598c44099c40fee649af59817'}
-  - {seq: 1, filename: KR6j0410_001.yaml, hash: 'sha256:a0c82779e7eed2ae42e99eb72c43a83022501d7129c9a7df0cff8f0df9c32998'}
+  - {seq: 1, filename: KR6j0410_001.yaml, hash: 'sha256:04dee0af312c93fe6ebeacd1bdb2e5f8e986506ead76001ad9d8633b8569cd8d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0410_001.markers.yaml, hash: 'sha256:3388ad086c7c9a828d87febc4f834d3aa44a18bbe65d1978bdfb58fd9ee76f1e'}
+  - {seq: 0, role: markers, filename: assets/KR6j0410_000.markers.yaml, hash: 'sha256:9766df8b53f30d08b7afdfc795ec6efc4319a873b912d2938f46a3f8ee612336'}
+  - {seq: 1, role: markers, filename: assets/KR6j0410_001.markers.yaml, hash: 'sha256:df199929fb590c3f6938eeae6d153228a8afe31613d44682e616151446f774a8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說文殊師利法寶藏陀羅尼經
   type: juan
   level: 1
-hash: sha256:0500732b407f1c8e27fcab2fb529904a2706a43ae9e83d95922e917a50210e62
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:9c499b82dee4d792e99c5acfad516515105789d1cd109b6259d554dc505647f4
