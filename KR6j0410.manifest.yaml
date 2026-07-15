@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0410/v1
 canonical_location: https://kanripo.org/bkk/KR6j0410/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說文殊師利法寶藏陀羅尼經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0410_000.yaml, hash: 'sha256:ba796debd6a147521e3831b68f54a0d589b4620598c44099c40fee649af59817'}
-  - {seq: 1, filename: KR6j0410_001.yaml, hash: 'sha256:04dee0af312c93fe6ebeacd1bdb2e5f8e986506ead76001ad9d8633b8569cd8d'}
+  - {seq: 1, filename: KR6j0410_001.yaml, hash: 'sha256:4c5d9160fb65f5d8047c4c77eea7dcf3c3a061e608f7483c14120c47cc8c17ff'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0410_000.markers.yaml, hash: 'sha256:9766df8b53f30d08b7afdfc795ec6efc4319a873b912d2938f46a3f8ee612336'}
-  - {seq: 1, role: markers, filename: assets/KR6j0410_001.markers.yaml, hash: 'sha256:df199929fb590c3f6938eeae6d153228a8afe31613d44682e616151446f774a8'}
+  - {seq: 1, role: markers, filename: assets/KR6j0410_001.markers.yaml, hash: 'sha256:acb67f7baa44d45d8f64699dbc3a1272b80904d1b43d16f382e5cd22f71fdffe'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 佛說文殊師利法寶藏陀羅尼經
   type: juan
   level: 1
-hash: sha256:9c499b82dee4d792e99c5acfad516515105789d1cd109b6259d554dc505647f4
+hash: sha256:0f88188156ebc3d8efc8a15d1917ed5ae88b0f785bf8756d94e9cd01e0de4cb8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
